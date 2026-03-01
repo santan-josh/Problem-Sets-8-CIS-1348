@@ -1,0 +1,19 @@
+
+---
+### For each problem create `main.py` inside the problem folder.
+
+#### Python Usage and Restrictions
+
+**You may use:**
+- Dictionaries (basic operations: `dict[key]`, `dict[key] = value`, `for key in dict:`)
+- List sort methods (`.sort()`)
+
+**Do not use:**
+- Regular expressions (`re` module)
+- Exception handling (`try`/`except`/`finally`)
+- Lambda expressions
+- Functions as arguments (`sorted(key=...)`, `map()`, `filter()`, `reduce()`, etc.)
+- Built-in helpers: `any()`, `all()`, `enumerate()`, `zip()`
+- Dictionary iteration methods: `.items()`, `.keys()`, `.values()`
+- Comprehensions (list/dict/set)
+- External libraries: `pandas`, `numpy`, `csv` module
